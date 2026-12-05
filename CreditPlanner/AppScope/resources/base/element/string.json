@@ -1,0 +1,12 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "学分规划"
+    },
+    {
+      "name": "app_desc",
+      "value": "鸿蒙 PC 学分与毕业进度规划模拟器"
+    }
+  ]
+}

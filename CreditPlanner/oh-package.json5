@@ -1,0 +1,11 @@
+{
+  "modelVersion": "6.1.1",
+  "name": "creditplanner",
+  "version": "1.0.0",
+  "description": "Credit and graduation progress planner for HarmonyOS PC",
+  "main": "",
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {},
+  "devDependencies": {}
+}

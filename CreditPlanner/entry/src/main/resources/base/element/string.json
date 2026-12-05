@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "学分与毕业进度规划"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "学分与毕业进度规划"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "学分规划"
+    }
+  ]
+}
